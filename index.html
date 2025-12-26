@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>Expense Tracker</h1>
+    </header>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h3>Total This Month</h3>
+            <p id="monthlyTotal">0.00 DT</p>
+        </div>
+        <div class="stat-card">
+            <h3>Today</h3>
+            <p id="dailyTotal">0.00 DT</p>
+        </div>
+    </section>
+
+    <section class="controls">
+        <input type="month" id="monthFilter">
+        <button id="exportCSV">Export CSV</button>
+    </section>
+
+    <section class="form-section">
+        <form id="expenseForm">
+            <input type="text" id="title" placeholder="Expense title" required>
+            <input type="number" id="amount" placeholder="Amount (DT)" required>
+            <select id="category">
+                <option>Food</option>
+                <option>Transport</option>
+                <option>Shopping</option>
+                <option>Bills</option>
+                <option>Other</option>
+            </select>
+            <button type="submit">Save Expense</button>
+        </form>
+    </section>
+
+    <section class="list-section">
+        <ul id="expenseList"></ul>
+    </section>
+</div>
+
+<script src="storage.js"></script>
+<script src="ui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
